@@ -1456,7 +1456,7 @@ API | Description | Auth | HTTPS | CORS |
 | [FindSaunaPlunge](https://findsaunaplunge.com/api/) | US cold plunge and sauna venues with dated, source-quoted temperatures and prices | No | Yes | Yes |
 | [FoodData Central](https://fdc.nal.usda.gov/) | National Nutrient Catalogue for Standard Reference | `apiKey` | Yes | Unknown |
 | [Healthcare.gov](https://www.healthcare.gov/developers/) | Educational content about the US Health Insurance Marketplace | No | Yes | Unknown |
-| [HealthVietnam](https://healthvietnam.com/openapi.json) | Clinical calculators (60), evidence-based health quizzes (52), and 134,700+ Vietnam medical facilities via OpenAPI and read-only MCP | No | Yes | Yes |
+| [HealthVietnam](https://healthvietnam.com/openapi.json) | Clinical calculators, quizzes, and Vietnam health directory (non-commercial w/ attribution) | No | Yes | Unknown |
 | [Humanitarian Data Exchange](https://data.humdata.org/) | Share humanitarian datasets related to emergencies, crises, and relief work | No | Yes | Unknown |
 | [Infermedica](https://developer.infermedica.com/docs/) | NLP based symptom checker and patient triage API for health diagnosis from text | `apiKey` | Yes | Yes |
 | [LAPIS](https://cov-spectrum.ethz.ch/public) | SARS-CoV-2 genomic sequences from public sources | No | Yes | Yes |
