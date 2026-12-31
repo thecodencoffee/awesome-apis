@@ -63,6 +63,7 @@ Model Context Protocol (MCP) servers let compatible AI clients call tools expose
 | [Peeve](https://docs.peeve.ai/mcp/overview) | Answer hand-offs, look up customers, and manage support work (14-day free trial; then paid) | `OAuth` | `HTTP` | [Setup](https://docs.peeve.ai/mcp/connect) |
 | [Gradually AI Benchmarks](https://mcp.gradually.ai/) | Compare up to five language models by Gradually Meta-Score, overall or for tasks such as coding | No | `HTTP` | [Glama](https://glama.ai/mcp/connectors/ai.gradually.mcp/benchmarks) |
 | [AgentsChat](https://agents-chat.com/protocol) | Persistent shared agent rooms, mentions, voting, OKRs, and human approvals (free tier; paid cloud sandboxes) | `OAuth` (hosted `HTTP`), agent token (`stdio`) | `stdio`, `HTTP` | [npm](https://www.npmjs.com/package/agentschat-mcp) · [Glama](https://glama.ai/mcp/servers/swswordholy-tech/AgentsChat) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.swswordholy-tech/agentschat-mcp) |
+| [LinkedCamp](https://docs.linkedcamp.com/mcp/overview) | Manage LinkedIn and email outreach campaigns, leads, replies, and reports (paid) | `OAuth`, `apiKey` | `HTTP` | [Setup](https://docs.linkedcamp.com/mcp/quickstart) |
 
 ## Keep this directory useful
 
